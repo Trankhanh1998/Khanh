@@ -14,6 +14,8 @@
     "@fontsource-variable/lexend": "^6.0.1",
     "@fontsource-variable/phudu": "^6.0.1",
     "@fontsource/be-vietnam-pro": "^6.0.1",
-    "@fontsource/lexend": "^6.0.1"
+    "@fontsource/lexend": "^6.0.1",
+    "@fontsource/mulish": "^6.0.1",
+    "@fontsource/nunito": "^6.0.1"
   }
 }
