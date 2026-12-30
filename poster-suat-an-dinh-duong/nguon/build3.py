@@ -1,6 +1,6 @@
 import re
 s=open('poster.html').read()
-logo=re.search(r'<div class="head">\s*(<svg.*?</svg>)',s,re.S).group(1)
+logo='<img class="logo" src="logo.png" alt="">'
 def clock(h,m,c,bg):
     import math
     ah=math.radians((h%12+m/60)*30);am=math.radians(m*6)
@@ -59,6 +59,7 @@ h2::before{{content:"";width:15px;height:50px;background:var(--b)}}
 .msg{{border:4px dashed #1f715b;border-radius:22px;padding:22px 20px 26px;text-align:center;color:#1f715b;position:relative}}
 .msg b{{font-weight:900;font-size:43px}} .msg p{{font-size:35px;font-weight:700;color:#23303f;margin-top:4px;white-space:nowrap}}
 .msg svg{{position:absolute;left:-26px;top:-34px;width:96px}}
+.head .logo{{height:138px;width:auto;flex:none}}
 </style></head><body><div class="p">
 <div class="head">{logo}<div><b>BỆNH VIỆN ĐA KHOA KHU VỰC CAI LẬY</b><span>KHOA DINH DƯỠNG</span></div></div>
 <h1>SUẤT ĂN DINH DƯỠNG</h1>
