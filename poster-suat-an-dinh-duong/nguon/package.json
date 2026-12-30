@@ -1,0 +1,19 @@
+{
+  "name": "p",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
+    "@fontsource-variable/lexend": "^6.0.1",
+    "@fontsource-variable/phudu": "^6.0.1",
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "@fontsource/lexend": "^6.0.1"
+  }
+}
