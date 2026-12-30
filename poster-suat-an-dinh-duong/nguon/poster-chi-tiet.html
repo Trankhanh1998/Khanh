@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Suất ăn dinh dưỡng, bản chi tiết</title>
+<link rel="stylesheet" href="node_modules/@fontsource-variable/phudu/index.css">
+<link rel="stylesheet" href="node_modules/@fontsource/be-vietnam-pro/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/be-vietnam-pro/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/be-vietnam-pro/600.css">
+<link rel="stylesheet" href="node_modules/@fontsource/be-vietnam-pro/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/be-vietnam-pro/800.css">
+<style>
+@page{margin:0}
+@media print{html,body,.p{height:1752.7px!important;overflow:hidden}}
+:root{--jade:#0a7565;--jade-d:#075a4e;--navy:#14305a;--rice:#ffcf3f;--mint:#e6f4ef;--ink:#1d2f45}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1240px;height:1754px;font-family:'Be Vietnam Pro';color:var(--ink);-webkit-print-color-adjust:exact}
+.p{position:relative;width:1240px;height:1754px;background:#fff;overflow:hidden}
+.p>*{position:absolute}
+.field{left:0;top:0}
+.head{left:72px;top:44px;display:flex;align-items:center;gap:20px;color:#fff}
+.head svg{width:100px;height:100px}
+.head b{display:block;font-weight:700;font-size:28px;line-height:1.25}
+.head span{font-size:23px;font-weight:500;color:#d5f1e8}
+h1{left:69px;top:178px;font-family:'Phudu Variable';font-weight:800;color:#fff;line-height:1}
+h1 span{display:block;white-space:nowrap}
+h1 .a{font-size:104px;margin-left:3px} h1 .b{font-size:113px;margin-top:2px}
+.def{left:72px;text-wrap:balance;top:416px;width:580px;color:#fff;font-size:25px;line-height:1.42;font-weight:500}
+.tray{left:624px;top:116px;width:590px}
+.time{left:72px;right:72px;top:560px;height:120px;background:var(--rice);border-radius:28px;color:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 40px;box-shadow:0 14px 30px rgba(5,50,42,.25)}
+.time h2{font-size:31px}
+.t{display:flex;align-items:center;gap:18px;white-space:nowrap}
+.t span{font-size:24px;font-weight:600;line-height:1.2}
+.t strong{font-family:'Phudu Variable';font-weight:800;font-size:92px;line-height:1}
+h2{font-weight:800;font-size:33px;line-height:1.2;color:var(--navy)}
+.diet{left:72px;right:72px;top:712px}
+.diet>p{font-size:21px;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;margin-top:20px}
+.d svg{width:84px;height:84px;display:block}
+.d b{display:block;font-size:26px;font-weight:700;color:var(--jade-d);line-height:1.25;margin-top:12px}
+.d p{font-size:21px;line-height:1.4;margin-top:3px;white-space:nowrap}
+.why{left:0;right:0;top:1030px;height:118px;padding:0 72px;display:flex;justify-content:space-between;align-items:center;background:var(--mint)}
+.w{display:flex;gap:16px;align-items:center} .w svg{width:62px;height:62px;flex:none}
+.w b{display:block;font-size:24px;font-weight:700;color:var(--navy);line-height:1.25}
+.w p{font-size:20px;line-height:1.35;white-space:nowrap}
+.reg{left:72px;top:1176px;width:520px}
+ol{list-style:none;margin-top:16px;display:grid;gap:15px}
+li{display:flex;gap:18px;font-size:22px;line-height:1.38;align-items:flex-start}
+li i{font-style:normal;flex:none;width:46px;height:46px;border-radius:50%;background:var(--jade);color:#fff;font-weight:800;font-size:24px;display:grid;place-items:center;margin-top:4px}
+li b{font-weight:700;color:var(--jade-d)}
+.tag{left:648px;top:1176px;width:520px}
+.tag>p{font-size:20.5px;line-height:1.4;margin-top:4px}
+.lab{margin-top:12px;border:2.5px solid var(--navy);border-radius:14px;padding:12px 18px 14px;display:grid;grid-template-columns:1fr 1fr;gap:7px 24px}
+.f{display:flex;align-items:flex-end;gap:8px;font-size:18px;font-weight:500;white-space:nowrap}
+.f.x{grid-column:span 2} .f u{text-decoration:none;flex:1;border-bottom:2px dotted #8b9bb0;margin-bottom:5px}
+.f mark{background:var(--rice);color:var(--navy);font-weight:700;padding:1px 7px;border-radius:5px;margin-left:-7px}
+.note{top:1500px;width:520px} .note h3{font-size:24px;font-weight:700;color:var(--jade-d);line-height:1.25}
+.note p{font-size:20.5px;line-height:1.42;margin-top:3px}
+.foot{left:0;right:0;bottom:0;height:132px;background:var(--navy);color:#fff;padding:0 72px;display:flex;align-items:center;justify-content:space-between}
+.foot b{display:block;font-size:21px;font-weight:600;color:var(--rice)}
+.foot p{font-size:28px;font-weight:700;line-height:1.3;margin-top:2px}
+.foot .m{font-size:19.5px;line-height:1.48;font-weight:500;color:#d6e3f5;border-left:3px solid var(--rice);padding-left:24px;white-space:nowrap}
+</style></head><body><div class="p">
+<svg class="field" width="1240" height="700" viewBox="0 0 1240 700"><defs><clipPath id="fc"><path d="M0 0H1240V610Q620 700 0 610Z"/></clipPath></defs><g clip-path="url(#fc)"><path d="M0 0H1240V700H0z" fill="#0a7565"/><circle cx="917" cy="350" r="345" fill="#0c8471"/></g></svg>
+<div class="head"><svg viewBox="0 0 200 200"><defs><path id="up" d="M24.660 120.200A78 78 0 1 1 175.340 120.200"/><path id="dn" d="M13.500 100a86.500 86.500 0 0 0 173 0"/></defs>
+<circle cx="100" cy="100" r="100" fill="#fff"/><circle cx="100" cy="100" r="96" fill="#1b5fa8"/><circle cx="100" cy="100" r="70" fill="#fff"/>
+<g fill="#fff" font-family="Be Vietnam Pro" font-weight="700" font-size="12" word-spacing="2"><text text-anchor="middle"><textPath href="#up" startOffset="50%">BỆNH VIỆN ĐA KHOA KHU VỰC CAI LẬY</textPath></text><text text-anchor="middle"><textPath href="#dn" startOffset="50%">KHOA DINH DƯỠNG</textPath></text></g>
+<path d="M85 42h30v28h28v30h-28v28H85v-28H57V70h28z" fill="#d8262f"/>
+<g fill="none" stroke="#fff" stroke-linecap="round"><path d="M100 54v66" stroke-width="3.500"/><path d="M91 64c2-8 19-7 19 2 0 10-20 9-20 19 0 9 17 8 17 16 0 7-12 7-12 13" stroke-width="3.500"/></g><circle cx="100" cy="51" r="3.500" fill="#fff"/>
+<g fill="#16937f" transform="translate(12 6) scale(.88)"><path id="h" d="M94 168c0-22-8-32-24-38l-15-8c-5-2-8 3-4 6l10 8-3 2c-10-6-15-16-19-28-2-5-8-3-7 2 3 20 9 33 22 41 10 6 17 8 18 17z"/><use href="#h" transform="translate(200 0) scale(-1 1)"/></g></svg><div><b>Bệnh viện Đa khoa Khu vực Cai Lậy</b><span>Khoa Dinh dưỡng</span></div></div>
+<h1><span class="a">SUẤT ĂN</span><span class="b">DINH DƯỠNG</span></h1>
+<p class="def">Phần ăn được thiết kế theo chỉ định dinh dưỡng của bác sĩ, dành cho người bệnh nội trú để hỗ trợ điều trị.</p>
+<img class="tray" src="tray.png" alt="">
+<section class="time"><h2>Giao tận<br>giường bệnh</h2><div class="t"><span>Buổi<br>trưa</span><strong>10h30</strong></div><div class="t"><span>Buổi<br>chiều</span><strong>15h30</strong></div></section>
+<section class="diet"><h2>Các chế độ ăn phục vụ</h2><p>Khẩu phần của từng người theo chỉ định của bác sĩ điều trị.</p><div class="grid"><div class="d"><svg viewBox="0 0 80 80"><rect width="80" height="80" rx="22" fill="#fde4e4"/><path d="M40 64C22 51 14 42 14 31c0-9 6-15 14-15 5 0 9 2 12 7 3-5 7-7 12-7 8 0 14 6 14 15 0 11-8 20-26 33z" fill="#d8262f"/><path d="M12 39h15l5-10 8 20 6-13 3 3h19" fill="none" stroke="#fff" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round"/></svg><b>Tăng huyết áp</b><p>Ăn nhạt<br>Hạn chế mỡ và nội tạng</p></div><div class="d"><svg viewBox="0 0 80 80"><rect width="80" height="80" rx="22" fill="#dfeafa"/><rect x="15" y="13" width="32" height="46" rx="10" fill="#1b5fa8"/><rect x="20" y="19" width="22" height="17" rx="3" fill="#fff"/><path d="M24 30l4-5 4 4 6-6" fill="none" stroke="#1b5fa8" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31" cy="46" r="4.500" fill="#fff"/><rect x="26" y="59" width="10" height="10" rx="1.500" fill="#9dbbe0"/><path d="M57 32c7 10 11 15 11 21a11 11 0 0 1-22 0c0-6 4-11 11-21z" fill="#d8262f" stroke="#dfeafa" stroke-width="3"/><path d="M51 54c0 4 2 6 5 6" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/></svg><b>Đái tháo đường</b><p>Tăng rau xanh<br>Giảm cơm</p></div><div class="d"><svg viewBox="0 0 80 80"><rect width="80" height="80" rx="22" fill="#fbe6da"/><g id="k"><path d="M29 17c-11 0-17 10-17 22 0 11 5 20 13 20 7 0 10-5 9-11-1-4-3-5-3-9s4-5 6-9c3-7-1-13-8-13z" fill="#b8452f"/><path d="M33 39c5 1 5 6 5 12v15" fill="none" stroke="#e58a5f" stroke-width="4" stroke-linecap="round"/></g><use href="#k" transform="translate(80 0) scale(-1 1)"/></svg><b>Suy thận</b><p>Ăn nhạt<br>Giảm lượng thịt, cá</p></div><div class="d"><svg viewBox="0 0 80 80"><rect width="80" height="80" rx="22" fill="#dcf1ea"/><path d="M20 38c0-11 9-18 20-18s20 7 20 18z" fill="#fff"/><path d="M27 31l4 2M36 26l4 1M46 28l-3 3M52 33l-4 1" stroke="#b9d8cd" stroke-width="2" stroke-linecap="round"/><path d="M12 38h56c0 13-8 21-17 24v4H29v-4c-9-3-17-11-17-24z" fill="#0a7565"/><path d="M50 26L68 9M55 29L73 14" stroke="#e0a21a" stroke-width="3.500" stroke-linecap="round"/></svg><b>Bình thường</b><p>Đủ các nhóm chất<br>Cân bằng cho người bệnh</p></div></div></section>
+<section class="why"><div class="w"><svg viewBox="0 0 64 64"><path d="M32 4l24 8v18c0 15-10 25-24 30C18 55 8 45 8 30V12z" fill="#0a7565"/><path d="M21 32l8 8 15-17" fill="none" stroke="#fff" stroke-width="5.500" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>An toàn</b><p>Chế biến theo quy định<br>an toàn thực phẩm</p></div></div><div class="w"><svg viewBox="0 0 64 64"><rect x="10" y="9" width="44" height="51" rx="7" fill="#0a7565"/><rect x="22" y="3" width="20" height="12" rx="4" fill="#14305a"/><path d="M19 29l3 3 6-6M19 45l3 3 6-6M35 30h11M35 46h11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Theo bệnh lý</b><p>Phù hợp tình trạng bệnh<br>và nhu cầu dinh dưỡng</p></div></div><div class="w"><svg viewBox="0 0 64 64"><path d="M16 27a17 17 0 0 1 34 0z" fill="#0a7565"/><circle cx="33" cy="8" r="3.500" fill="#14305a"/><path d="M4 12h6v38h46M10 31h46v19M10 41h46" fill="none" stroke="#14305a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="18" cy="57" r="5" fill="#0a7565"/><circle cx="49" cy="57" r="5" fill="#0a7565"/></svg><div><b>Tiện lợi</b><p>Giao tận giường bệnh<br>nhanh chóng</p></div></div></section>
+<section class="reg"><h2>Cách đăng ký</h2><ol>
+<li><i>1</i><div><b>Báo Bác sĩ hoặc Điều dưỡng</b><br>tại khoa điều trị để đặt suất ăn.</div></li>
+<li><i>2</i><div><b>Cho biết dị ứng, món kiêng</b><br>và thói quen ăn uống của người bệnh.</div></li>
+<li><i>3</i><div><b>Nhận suất ăn tại giường</b><br>và kiểm tra tem trước khi ăn.</div></li></ol></section>
+<section class="tag"><h2>Kiểm tra tem suất ăn</h2><p>Đối chiếu các mục tô vàng trước khi ăn.</p><div class="lab"><div class="f x"><span>Khoa điều trị</span><u></u></div><div class="f x"><mark>Họ tên</mark><u></u></div><div class="f"><span>Năm sinh</span><u></u></div><div class="f"><span>Phòng / giường</span><u></u></div><div class="f"><mark>Bữa ăn</mark><u></u></div><div class="f"><span>Ngày giao</span><u></u></div><div class="f"><mark>Năng lượng</mark><u></u></div><div class="f"><mark>Chế độ ăn</mark><u></u></div><div class="f x"><mark>Ghi chú</mark><u></u></div></div></section>
+<section class="note" style="left:72px"><h3>Nêm nếm vừa phải</h3><p>Suất ăn vẫn có gia vị để dễ ăn, ngon miệng. Lượng đường và muối được tính toán để tránh dư thừa.</p></section>
+<section class="note" style="left:648px"><h3>Năng lượng riêng cho từng người</h3><p>Bác sĩ chỉ định dựa trên cân nặng, chiều cao và mức độ vận động của người bệnh.</p></section>
+<footer class="foot"><div><b>Cần hỗ trợ về suất ăn</b><p>Liên hệ Bác sĩ hoặc Điều dưỡng tại khoa điều trị</p></div><div class="m">Ăn đúng chế độ<br>Dinh dưỡng hợp lý<br>Phục hồi sức khỏe</div></footer>
+</div></body></html>
